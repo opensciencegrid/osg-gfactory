@@ -153,6 +153,8 @@ ComputeCanada-Fir:
             value: GLUEX,LIGO,CLAS12
           GLIDEIN_Country:
             value: CA
+        submit_attrs:
+          environment: 'PELICAN_CLIENT_PREFERREDCACHES=https://osg-stash-sfu-computecanada-ca.nationalresearchplatform.org:8443,+'
     eic:
       GLUEX_CA_ComputeCanada-Fir-EIC:
         attrs:
@@ -165,16 +167,22 @@ ComputeCanada-Fir:
         attrs:
           GLIDEIN_Country:
             value: CA
+        submit_attrs:
+          environment: 'PELICAN_CLIENT_PREFERREDCACHES=https://osg-stash-sfu-computecanada-ca.nationalresearchplatform.org:8443,+'
     ligo1x4:
       GLUEX_CA_ComputeCanada-Fir_ligo1x4:
         attrs:
           GLIDEIN_Country:
             value: CA
+        submit_attrs:
+          environment: 'PELICAN_CLIENT_PREFERREDCACHES=https://osg-stash-sfu-computecanada-ca.nationalresearchplatform.org:8443,+'
     ligo1x8:
       GLUEX_CA_ComputeCanada-Fir_ligo1x8:
         attrs:
           GLIDEIN_Country:
             value: CA
+        submit_attrs:
+          environment: 'PELICAN_CLIENT_PREFERREDCACHES=https://osg-stash-sfu-computecanada-ca.nationalresearchplatform.org:8443,+'
 
 Duke-NCShare:
   duke-ncshare-ce1.svc.osg-htc.org:
